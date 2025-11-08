@@ -1,0 +1,109 @@
+{
+    "books": [
+        {
+            "title": "Clean Code",
+            "author": "Robert C. Martin",
+            "publisher": "Prentice Hall",
+            "year": 2008,
+            "volume": 1
+        },
+        {
+            "title": "The Pragmatic Programmer",
+            "author": "Andrew Hunt and David Thomas",
+            "publisher": "Addison-Wesley Professional",
+            "year": 1999,
+            "volume": 1
+        },
+        {
+            "title": "Deep Learning with Python",
+            "author": "Fran\u00c3\u00a7ois Chollet",
+            "publisher": "Manning Publications",
+            "year": 2017,
+            "volume": 2
+        },
+        {
+            "title": "Harry Potter and the Philosopher\u00e2\u20ac\u2122s Stone",
+            "author": "J.K. Rowling",
+            "publisher": "Bloomsbury",
+            "year": 1997,
+            "volume": 1
+        },
+        {
+            "title": "The Great Gatsby",
+            "author": "F. Scott Fitzgerald",
+            "publisher": "Charles Scribner\u00e2\u20ac\u2122s Sons",
+            "year": 1925,
+            "volume": 1
+        },
+        {
+            "title": "To Kill a Mockingbird",
+            "author": "Harper Lee",
+            "publisher": "J.B. Lippincott & Co.",
+            "year": 1960,
+            "volume": 1
+        },
+        {
+            "title": "1984",
+            "author": "George Orwell",
+            "publisher": "Secker & Warburg",
+            "year": 1949,
+            "volume": 1
+        },
+        {
+            "title": "The Hobbit",
+            "author": "J.R.R. Tolkien",
+            "publisher": "George Allen & Unwin",
+            "year": 1937,
+            "volume": 1
+        },
+        {
+            "title": "The Catcher in the Rye",
+            "author": "J.D. Salinger",
+            "publisher": "Little, Brown and Company",
+            "year": 1951,
+            "volume": 1
+        },
+        {
+            "title": "Python Crash Course",
+            "author": "Eric Matthes",
+            "publisher": "No Starch Press",
+            "year": 2015,
+            "volume": 2
+        },
+        {
+            "title": "Introduction to Algorithms",
+            "author": "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",
+            "publisher": "MIT Press",
+            "year": 2009,
+            "volume": 3
+        },
+        {
+            "title": "The Psychology of Money",
+            "author": "Morgan Housel",
+            "publisher": "Harriman House",
+            "year": 2020,
+            "volume": 1
+        },
+        {
+            "title": "Sapiens: A Brief History of Humankind",
+            "author": "Yuval Noah Harari",
+            "publisher": "Harper",
+            "year": 2011,
+            "volume": 1
+        },
+        {
+            "title": "The Lean Startup",
+            "author": "Eric Ries",
+            "publisher": "Crown Business",
+            "year": 2011,
+            "volume": 1
+        },
+        {
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "publisher": "Penguin Random House",
+            "year": "2018",
+            "volume": "1"
+        }
+    ]
+}
